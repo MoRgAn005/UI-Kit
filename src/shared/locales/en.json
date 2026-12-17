@@ -1,0 +1,66 @@
+{
+  "app": {
+    "name": "Tech shop",
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "pickup": "Pickup points",
+    "language": "Interface language"
+  },
+  "catalog": {
+    "title": "Product catalog",
+    "search": "Search products",
+    "placeholder": "Enter a product name",
+    "find": "Search",
+    "reset": "Reset",
+    "count": "Products found: {{count}}",
+    "loading": "Loading products from API…",
+    "api": "Data loaded from DummyJSON API.",
+    "fallback": "API unavailable. Showing a saved copy of the catalog.",
+    "retry": "Retry request",
+    "empty": "No products found.",
+    "details": "Details",
+    "add": "Add to cart",
+    "close": "Close"
+  },
+  "pagination": {
+    "label": "Catalog pages",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty.",
+    "go": "Go to catalog",
+    "each": "{{price}} each",
+    "increase": "Increase quantity: {{name}}",
+    "decrease": "Decrease quantity: {{name}}",
+    "remove": "Remove",
+    "total": "Total: {{total}}",
+    "clear": "Clear cart"
+  },
+  "map": {
+    "title": "Pickup points",
+    "description": "Sample pickup points on the map of Novosibirsk.",
+    "label": "Pickup point map",
+    "selected": "Selected pickup point: {{name}}",
+    "point1": "Pickup point 1 — Downtown",
+    "point2": "Pickup point 2 — North",
+    "point3": "Pickup point 3 — Left bank",
+    "osm": "OpenStreetMap · fallback map",
+    "noKey": "No Yandex Maps API key configured. OpenStreetMap is used instead. Add VITE_YANDEX_MAPS_KEY to .env.local and restart the app.",
+    "getKey": "How to get a Yandex Maps API key",
+    "loading": "Loading map…",
+    "error": "Yandex Maps could not load. Check your connection, API key and domain restrictions.",
+    "tileError": "Some OpenStreetMap tiles failed to load. Check your connection.",
+    "useOsm": "OpenStreetMap",
+    "yandex": "Yandex Maps · JavaScript API 2.1",
+    "useYandex": "Yandex Maps",
+    "address": "Find an address",
+    "addressPlaceholder": "Example: 25 Krasny Avenue, Novosibirsk",
+    "search": "Find on map",
+    "emptyInput": "Enter an address to search.",
+    "notFound": "Address not found.",
+    "geocodeError": "Geocoder request failed. Check your connection and API access.",
+    "keyRequired": "An HTTP Geocoder API key in .env.local is required for address search."
+  }
+}
