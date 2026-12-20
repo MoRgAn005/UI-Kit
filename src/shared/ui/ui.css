@@ -1,0 +1,74 @@
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 14px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+}
+.ui-button--secondary {
+  color: #333;
+  background: white;
+  border-color: #ccc;
+}
+.ui-button:hover:not(:disabled) { filter: brightness(.92); }
+.ui-button:disabled { opacity: .5; cursor: default; }
+.ui-field { flex: 1; min-width: 180px; }
+.ui-field label { display: block; font-size: 14px; margin-bottom: 5px; }
+.ui-input-wrap { position: relative; }
+.ui-input {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font: inherit;
+}
+.ui-input-wrap--icon .ui-input { padding-left: 32px; }
+.ui-input-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  pointer-events: none;
+}
+.ui-input[aria-invalid="true"] { border-color: #b23131; }
+.ui-error { display: block; color: #b23131; font-size: 14px; margin: 6px 0; }
+.ui-form { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
+.ui-form > .ui-button { margin-top: 25px; }
+.ui-pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 20px 0; }
+.ui-modal-open { overflow: hidden; }
+.ui-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0006;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+  z-index: 1000;
+}
+.ui-modal {
+  width: min(100%, 440px);
+  max-height: 90vh;
+  overflow: auto;
+  background: white;
+  border-radius: 6px;
+  padding: 20px;
+}
+.ui-modal-header { display: flex; justify-content: space-between; align-items: start; gap: 10px; }
+.ui-modal-header h2 { margin: 0 0 12px; font-size: 20px; }
+.ui-close { background: transparent; border: 0; cursor: pointer; color: #333; }
+.ui-map { width: 100%; height: 400px; background: #e7e7e7; border: 1px solid #ccc; }
+.ui-notice { padding: 12px; border: 1px solid #ccc; border-radius: 5px; background: white; }
+.ui-spinner { animation: ui-spin .8s linear infinite; }
+@keyframes ui-spin { to { transform: rotate(360deg); } }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+  outline: 2px solid #426b9b;
+  outline-offset: 3px;
+}
